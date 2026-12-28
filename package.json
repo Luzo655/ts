@@ -1,0 +1,16 @@
+{
+  "name": "hw_12_ts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "Потрібно описати типи і написати функції, які рахують вартість замовлення в кав'ярні. Теми: типізація змінних і функцій, `enum`, `interface`, `as const`, необов'язкові параметри.",
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  },
+  "keywords": [],
+  "type": "commonjs"
+}
