@@ -2,13 +2,13 @@
 enum DrinkSize {
     Small = "S",
     Medium = "M",
-    Large = "L",
+    Large = "L"
 }
 
 enum OrderStatus {
     New = "Нове",
     Paid = "Оплачене",
-    Ready = "Готове",
+    Ready = "Готове"
 }
 
 // 2. Константи
